@@ -1,13 +1,23 @@
 # ``HarmoniQ``
 
-<!--@START_MENU_TOKEN@-->Summary<!--@END_MENU_TOKEN@-->
+Una librería Swift para iOS que expone servicios utilitarios de computación/cuántica simulada, pensada para integrarse vía Swift Package Manager e importarse con `import HarmoniQ`.
 
 ## Overview
 
-<!--@START_MENU_TOKEN@-->Text<!--@END_MENU_TOKEN@-->
+- Instalación (SPM): añade el repositorio a tu proyecto o a `Package.swift`.
+- Configuración: llama a `QuantumService.configure(token:)` en el `init` de tu `App`.
+- Usa las APIs expuestas para consultar recursos y ejecutar tareas.
 
-## Topics
+### Ejemplo rápido
 
-### <!--@START_MENU_TOKEN@-->Group<!--@END_MENU_TOKEN@-->
+```swift
+import SwiftUI
+import HarmoniQ
 
-- <!--@START_MENU_TOKEN@-->``Symbol``<!--@END_MENU_TOKEN@-->
+@main
+struct MyQuantumApp: App {
+    init() {
+        QuantumService.configure(token: "tu_token_aqui")
+    }
+    var body: some Scene { WindowGroup { Text("Hola, HarmoniQ") } }
+}
